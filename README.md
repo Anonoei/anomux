@@ -1,3 +1,5 @@
 # AnoMUX
+ My tmux configuration
 
- - Install: `$SHELL <(curl -sS https://raw.githubusercontent.com/anonoei/anomux/main/install.sh)`
+## Install
+1. Run `$SHELL <(curl -sS https://raw.githubusercontent.com/anonoei/anomux/main/install.sh)`
