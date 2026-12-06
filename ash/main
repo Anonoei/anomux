@@ -27,13 +27,7 @@ function _extra_anomux_uninstall {
 }
 
 function _extra_anomux_update {
-    old_path=$PWD
-    cd ${HOME}/.config/tmux
-    if [[ ! -z $(git fetch --dry-run) ]]; then
-        git pull
-    fi
-
-    cd $old_path
+    ash git_update "${HOME}/.config/tmux"
 }
 
 function _extra_anomux_deps {
