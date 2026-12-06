@@ -2,12 +2,12 @@
 # AnoMUX extra for ash. Shared behaviour comes from ash-cli's lib/extra.sh
 
 if [[ -z "$ASH_ROOT" ]]; then
-    source "${HOME}/.local/ash/a.sh"
+    source "${ASH_PREFIX:-$HOME/.local}/ash/a.sh"
 fi
 
 EXTRA_NAME=anomux
 EXTRA_TITLE=AnoMUX
-EXTRA_DEST="${HOME}/.config/tmux"
+EXTRA_DEST="${XDG_CONFIG_HOME:-$HOME/.config}/tmux"
 
 function _extra_anomux_deps {
     case $ASH_PKGMAN in

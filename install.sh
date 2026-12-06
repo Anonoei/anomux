@@ -2,12 +2,12 @@
 # (C) Anonoei, Licenced under the MIT license
 
 AINST_SRC="https://github.com/Anonoei/anomux"
-AINST_ROOT="${HOME}/.config/tmux"
+AINST_ROOT="${XDG_CONFIG_HOME:-$HOME/.config}/tmux"
 # ---------------------- #
 
 # --- bootstrap shared helpers (installed copy, else fetched) --- #
 if ! declare -F ash_has &>/dev/null; then
-    _ASH_LIB="${ASH_ROOT:-$HOME/.local/ash}/lib/common.sh"
+    _ASH_LIB="${ASH_ROOT:-${ASH_PREFIX:-$HOME/.local}/ash}/lib/common.sh"
     if [[ -f "$_ASH_LIB" ]]; then
         source "$_ASH_LIB"
     else
