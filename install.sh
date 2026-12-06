@@ -39,7 +39,7 @@ function _parse_args {
             exit 1
             ;;
     esac
-    _parse_args $*
+    _parse_args "$@"
 }
 
 function anomux_pre {
@@ -51,7 +51,7 @@ function anomux_post {
 
 if [ "${BASH_SOURCE[0]}" -ef "$0" ]
 then
-    _parse_args $*
+    _parse_args "$@"
     ash_require git || exit 10
     echo "Cloning AnoMUX..."
     ash_git_clone_or_update "$AINST_SRC" "${AINST_ROOT}"
